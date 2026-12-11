@@ -41,6 +41,12 @@ const skillCategories = [
     tag: 'PREDICTIVE',
     skills: ['scikit-learn', 'Data Modeling', 'Data Visualization', 'Leaflet', 'Python Data Stack'] 
   },
+  { 
+    title: 'Languages & Collaboration', 
+    desc: 'Cross-cultural communication and technical presentation readiness for global engineering teams.', 
+    tag: 'GLOBAL PROFILE',
+    skills: ['German (A1 Finished)', 'English (Fluent)', 'Technical Paper Presentation', 'Agile Teams'] 
+  },
 ];
 
 const Skills = () => {
@@ -220,7 +226,7 @@ const Skills = () => {
                 {category.tag}
               </span>
               <span className="text-xs font-mono text-white/40">
-                [ 0{i + 1} / 06 ]
+                [ {String(i + 1).padStart(2, '0')} / {String(skillCategories.length).padStart(2, '0')} ]
               </span>
             </div>
 

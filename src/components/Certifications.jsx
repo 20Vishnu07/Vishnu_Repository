@@ -5,6 +5,9 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 gsap.registerPlugin(ScrollTrigger);
 
 const certData = [
+  { issuer: "NPTEL • IIT Kanpur", title: "Foundations of Immersive Design for AR/VR", tag: "Elite Silver • 88%", match: "99% Match" },
+  { issuer: "NPTEL • IISc Bangalore", title: "Fundamentals of GenAI & Large Language Models", tag: "Elite • 73%", match: "99% Match" },
+  { issuer: "Language Credential", title: "German Language Certification (A1 Level)", tag: "German A1 • Finished", match: "100% Match" },
   { issuer: "Microsoft", title: "Introduction to Generative AI Concepts", tag: "AI / GenAI", match: "99% Match" },
   { issuer: "Qualcomm", title: "AI Upskilling: Technical Foundation", tag: "Artificial Intelligence", match: "98% Match" },
   { issuer: "IBM / ProoV", title: "AI-Assisted Code Modernization", tag: "Code Modernization", match: "99% Match" },
@@ -96,7 +99,7 @@ const Certifications = () => {
           .animate-marquee {
             display: flex;
             width: max-content;
-            animation: marquee 45s linear infinite;
+            animation: marquee 52s linear infinite;
           }
           .animate-marquee:hover {
             animation-play-state: paused;
@@ -111,7 +114,7 @@ const Certifications = () => {
           {duplicatedData.map((cert, i) => (
             <div 
               key={i} 
-              className="shrink-0 w-[280px] md:w-[350px] h-[180px] md:h-[200px] bg-[#101010] border border-white/10 rounded-2xl p-6 flex flex-col justify-between group hover:border-red-600/60 hover:bg-[#151515] hover:-translate-y-2 hover:shadow-[0_15px_40px_rgba(229,9,20,0.2)] transition-all duration-300 cursor-pointer relative overflow-hidden"
+              className="shrink-0 w-[280px] md:w-[350px] min-h-[205px] md:min-h-[220px] bg-[#101010] border border-white/10 rounded-2xl p-6 flex flex-col justify-between group hover:border-red-600/60 hover:bg-[#151515] hover:-translate-y-2 hover:shadow-[0_15px_40px_rgba(229,9,20,0.2)] transition-all duration-300 cursor-pointer relative overflow-hidden"
             >
               {/* Internal Glossy Gradient */}
               <div className="absolute inset-0 bg-gradient-to-br from-red-600/0 via-transparent to-red-600/10 opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none" />

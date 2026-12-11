@@ -7,12 +7,28 @@ gsap.registerPlugin(ScrollTrigger);
 // Authentic Project Data based on your engineering portfolio
 const projectsData = [
   {
+    title: "AuditLens (SIH 2026)",
+    category: "AI & Compliance Intel",
+    description: "AI co-pilot for automated AICTE application validation, PaddleOCR extraction, authenticity checks, and hash-chained audit trails.",
+    tags: ["FastAPI", "PaddleOCR", "PostgreSQL", "React"],
+    match: "99%",
+    episode: "S01 E01"
+  },
+  {
+    title: "Landslide EWS",
+    category: "IoT & Satellite Fusion",
+    description: "Offline-first landslide early warning system fusing Sentinel-1/2 satellite data with ESP32 IoT sensor nodes and Twilio/GSM alerts.",
+    tags: ["Python", "ESP32", "ESP-NOW", "Sentinel SAR"],
+    match: "99%",
+    episode: "S01 E02"
+  },
+  {
     title: "DEARES EV Estimator",
     category: "AI & Embedded Systems",
     description: "Energy-aware EV range and state-of-charge estimator using a Kalman filter and physics-based modelling. 1st Prize Hackathon.",
     tags: ["Python", "C++", "Kalman Filter"],
     match: "99%",
-    episode: "S01 E01"
+    episode: "S01 E03"
   },
   {
     title: "LangBridge",
@@ -20,7 +36,7 @@ const projectsData = [
     description: "Multilingual speech and text translation pipeline (ASR, MT, TTS) for Indian regional languages built for Smart India Hackathon.",
     tags: ["Node.js", "React", "PostgreSQL", "Redis"],
     match: "98%",
-    episode: "S01 E02"
+    episode: "S01 E04"
   },
   {
     title: "NourishNet",
@@ -28,7 +44,7 @@ const projectsData = [
     description: "Surplus food redistribution platform with map-based discovery, phone-OTP authentication, and ML surplus prediction.",
     tags: ["Next.js", "FastAPI", "MySQL", "Scikit-Learn"],
     match: "97%",
-    episode: "S01 E03"
+    episode: "S01 E05"
   },
   {
     title: "Bus Navigation Backend",
@@ -36,7 +52,7 @@ const projectsData = [
     description: "Backend system for real-time bus navigation, developed as part of Google Developer Group On-Campus.",
     tags: ["Node.js", "FastAPI", "PostgreSQL"],
     match: "99%",
-    episode: "S01 E04"
+    episode: "S01 E06"
   },
   {
     title: "Workora Hospital DB",
@@ -44,7 +60,7 @@ const projectsData = [
     description: "User authentication system and hospital database maintenance website developed during internship.",
     tags: ["React", "SQL", "Auth"],
     match: "96%",
-    episode: "S01 E05"
+    episode: "S01 E07"
   },
   {
     title: "Thiranex E-Commerce",
@@ -52,7 +68,7 @@ const projectsData = [
     description: "E-commerce platform and task manager application built during full-stack internship.",
     tags: ["React", "JavaScript", "CSS"],
     match: "99%",
-    episode: "S01 E06"
+    episode: "S01 E08"
   },
   {
     title: "Portfolio Cinematics",
@@ -60,7 +76,7 @@ const projectsData = [
     description: "Award-winning dark studio interactive portfolio featuring GSAP physics and responsive layouts.",
     tags: ["React", "GSAP", "Tailwind", "Vite"],
     match: "99%",
-    episode: "S01 E07"
+    episode: "S01 E09"
   }
 ];
 
@@ -86,7 +102,8 @@ const Projects = () => {
         if (index < 3) { row = 0; col = index; }
         else if (index === 3) { row = 1; col = 0; }
         else if (index === 4) { row = 1; col = 2; }
-        else { row = 2; col = index - 5; }
+        else if (index < 8) { row = 2; col = index - 5; }
+        else { row = 3; col = 1; }
         return { row, col };
       };
 
@@ -235,7 +252,7 @@ const Projects = () => {
   }, []);
 
   return (
-    <section id="projects" ref={containerRef} className="bg-[#0b0b0b] min-h-[100svh] md:min-h-[170vh] relative font-sans overflow-x-clip text-white w-full flex items-center justify-center py-24 md:py-40 select-none">
+    <section id="projects" ref={containerRef} className="bg-[#0b0b0b] min-h-[100svh] md:min-h-[195vh] relative font-sans overflow-x-clip text-white w-full flex items-center justify-center py-24 md:py-40 select-none">
       
       {/* Background Netflix Cinematic Title Watermark */}
       <div className="absolute top-10 left-0 w-full flex items-start justify-center pointer-events-none z-0">

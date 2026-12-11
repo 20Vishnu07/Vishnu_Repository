@@ -110,7 +110,7 @@ const About = () => {
                 I am <span className="text-white font-bold drop-shadow">Vishnu D</span>, a B.E. ECE student at R.M.K. Engineering College.
               </p>
               <p className="text-sm md:text-base text-white/60 font-light leading-relaxed">
-                My technical narrative bridges rigorous algorithmic problem-solving with scalable forward-deployed engineering. I specialize in translating complex GenAI models and backend logic into resilient, production-ready infrastructure using modern CI/CD, Docker, and Kubernetes.
+                My technical narrative bridges rigorous algorithmic problem-solving with scalable forward-deployed engineering. I specialize in translating complex GenAI models and backend logic into resilient, production-ready infrastructure using modern CI/CD, Docker, and Kubernetes, complemented by completed German A1 language certification.
               </p>
             </div>
             
@@ -118,6 +118,7 @@ const About = () => {
               <span className="px-3.5 py-1.5 rounded bg-white/5 border border-white/10 text-xs font-mono text-white/80">AI & ML</span>
               <span className="px-3.5 py-1.5 rounded bg-white/5 border border-white/10 text-xs font-mono text-white/80">Forward Deployed Engineering</span>
               <span className="px-3.5 py-1.5 rounded bg-white/5 border border-white/10 text-xs font-mono text-white/80">System Architecture</span>
+              <span className="px-3.5 py-1.5 rounded bg-white/5 border border-white/10 text-xs font-mono text-white/80">German A1</span>
             </div>
           </div>
 
@@ -143,15 +144,19 @@ const About = () => {
               <ul className="space-y-3.5 text-sm text-white/80 font-light">
                 <li className="flex items-start gap-2.5">
                   <span className="text-red-500 font-bold">&#8250;</span>
-                  <span>1st Prize in <strong className="text-white">Internal Hackathon 2026 (RMKEC)</strong> & 3rd Prize in Paper Presentation.</span>
+                  <span>1st Prize in <strong className="text-white">Internal Hackathon 2026 (RMKEC)</strong> &amp; 3rd Prize in Paper Presentation at <strong className="text-white">S.A. Engineering College</strong>.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <span className="text-red-500 font-bold">&#8250;</span>
-                  <span>Backend Member at <strong className="text-white">GDG On-Campus</strong> & active <strong className="text-white">IEEE ComSoc</strong> Student Member.</span>
+                  <span>2nd Prize in Technical Quiz at <strong className="text-white">Technopoly (IEEE Day)</strong>.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <span className="text-red-500 font-bold">&#8250;</span>
-                  <span><strong>15+ Professional Certifications</strong> spanning AI (Microsoft, Qualcomm, IBM), Cloud & DevOps (Docker, Kubernetes), and Embedded Systems.</span>
+                  <span>Backend Member at <strong className="text-white">GDG On-Campus</strong> &amp; active <strong className="text-white">IEEE ComSoc</strong> Student Member.</span>
+                </li>
+                <li className="flex items-start gap-2.5">
+                  <span className="text-red-500 font-bold">&#8250;</span>
+                  <span><strong>17+ Professional Certifications</strong> including NPTEL Elite (IISc Bangalore GenAI &amp; LLMs, IIT Kanpur AR/VR Silver), Microsoft, Qualcomm, IBM, Docker/K8s, &amp; <strong className="text-white">German Language A1</strong>.</span>
                 </li>
               </ul>
             </div>

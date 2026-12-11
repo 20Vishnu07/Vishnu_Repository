@@ -184,6 +184,7 @@ const Hero = () => {
           <div className="hidden md:flex items-center gap-2 text-xs font-mono text-white/50 tracking-wider">
             <span className="px-2 py-0.5 border border-white/20 rounded bg-black/40">FULL-STACK 4K</span>
             <span className="px-2 py-0.5 border border-white/20 rounded bg-black/40">AI / ML CERTIFIED</span>
+            <span className="px-2 py-0.5 border border-white/20 rounded bg-black/40">GERMAN A1</span>
           </div>
         </div>
 
@@ -279,7 +280,7 @@ const Hero = () => {
             <div className="p-5 bg-black/80 backdrop-blur-2xl border border-white/15 rounded-xl shadow-2xl max-w-xs">
               <h3 className="text-xs font-mono uppercase tracking-widest text-red-500 font-bold mb-2">Core Stack & Awards</h3>
               <p className="text-xs text-white/80 leading-relaxed font-light">
-                1st Prize - Internal Hackathon 2026, Backend Member at GDG, and AI Enthusiast.
+                1st Prize - Internal Hackathon 2026, 2nd Prize - Technopoly IEEE Day Technical Quiz, 3rd Prize - Paper Presentation (S.A. Engineering College), Backend Member at GDG, & German A1 Certified.
               </p>
             </div>
           </div>
